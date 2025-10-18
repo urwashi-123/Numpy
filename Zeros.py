@@ -1,0 +1,4 @@
+# Every place have 0 (zero) value
+import numpy as np
+arr=np.zeros([3,3])
+print(arr)
